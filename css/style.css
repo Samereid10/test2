@@ -1,0 +1,316 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Alegreya", serif;
+}
+.container {
+  width: 90%;
+  margin: auto;
+  padding-top: 90px;
+}
+.clear-fix {
+  clear: both;
+}
+
+.special-heading {
+  font-size: 32px;
+  font-weight: 100;
+  margin-bottom: 25px;
+}
+
+.cards-heading {
+  color: #303030;
+  font-size: 22px;
+  font-weight: 100;
+}
+#landing-page {
+  height: 100vh;
+  background-image: url(../images/landing-page.jpg);
+  background-position: center center;
+}
+
+#landing-page .intro-content {
+  color: #ffffff;
+  padding: 250px 0 0 0;
+  text-align: center;
+}
+#landing-page .intro-content span {
+  font-size: 22px;
+}
+
+h1 {
+  font-size: 70px;
+  margin: 10px 0;
+  font-weight: 200;
+}
+#landing-page .intro-content p {
+  font-size: 24px;
+}
+
+#landing-page .intro-content button {
+  padding: 15px 20px;
+  color: white;
+  border-radius: 5px;
+  margin-top: 15px;
+  transition: 0.3s;
+}
+#landing-page .intro-content .btn-1 {
+  background-color: #8e7754;
+  border: 2px solid #8e7754;
+  margin-right: 8px;
+}
+#landing-page .intro-content .btn-1:hover,
+#landing-page .intro-content .btn-2:hover {
+  background-color: white;
+  color: black;
+}
+
+#landing-page .intro-content .btn-2 {
+  background-color: transparent;
+  border: 2px solid white;
+}
+
+#features .container .image,
+#features .container .description {
+  width: 50%;
+  float: left;
+}
+#features .container .description {
+  margin-top: 30px;
+}
+
+#features .container .description p {
+  font-weight: 400;
+  color: #686868;
+  line-height: 1.8;
+  font-size: 17px;
+}
+
+#features .container .image img {
+  width: 80%;
+}
+
+#features .container .who-are-we .icon-list li {
+  padding: 5px 0;
+  margin-bottom: 2px;
+}
+
+#features .container .who-are-we .icon-list img {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  border: 1px solid rgba(0, 0, 0, 0.15);
+  float: left;
+  margin-right: 10px;
+}
+
+#features .container .who-are-we .description .icon-list .text {
+  float: left;
+  font-size: 17px;
+  color: #686868;
+  line-height: 48px;
+}
+
+#location {
+  background-color: #f8f8f8;
+}
+
+#location .container .content,
+#location .container .image {
+  width: 50%;
+  float: left;
+}
+#location .container .content {
+  margin-top: 50px;
+}
+
+#location .container .content p {
+  font-weight: 400;
+  color: #686868;
+  line-height: 1.8;
+  font-size: 17px;
+}
+
+#location .container .image img {
+  width: 100%;
+  margin-left: 10px;
+}
+
+#our-baking {
+  text-align: center;
+}
+
+#our-baking .container .parent {
+  margin-left: 30px;
+  margin-top: 50px;
+}
+#our-baking .content p {
+  font-size: 17px;
+  color: #888;
+  margin-top: 17px;
+}
+
+#our-baking .container .card {
+  float: left;
+  width: 33%;
+}
+#our-baking .container .card img {
+  width: 92%;
+}
+#our-baking .container .card p {
+  color: #888;
+  line-height: 1.86em;
+}
+
+#contact {
+  background-color: #f8f8f8;
+}
+#contact .container .cont-info,
+#contact .container .map {
+  width: 50%;
+  float: left;
+}
+
+#contact .container .cont-info .icon-list li {
+  padding: 5px 0;
+  margin-bottom: 2px;
+}
+#contact .container .cont-info .icon-list img {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  border: 1px solid rgba(0, 0, 0, 0.15);
+  background-color: #8e7754;
+  float: left;
+  margin-right: 10px;
+}
+#contact .container .cont-info .icon-list .text {
+  float: left;
+  font-size: 17px;
+  color: #686868;
+  line-height: 48px;
+}
+
+#footer {
+  background-color: #403d38;
+  margin-top: 50px;
+  font-size: 14px;
+}
+
+.footer-main {
+  background-color: #403d38;
+  color: #969696;
+  font-size: 16px;
+  opacity: 1;
+  visibility: visible;
+  transition: opacity 0.24s ease-in-out;
+  padding: 62px 0 52px 0;
+}
+
+.cont-color {
+  color: #969696;
+}
+
+.footer .container .row .box {
+  padding: 0 15px;
+  float: left;
+  width: 25%;
+}
+
+.container .row .box .widget .widget-title {
+  color: white;
+  font-size: 18px;
+}
+
+.box .widget .textwidget p {
+  font-size: 16px;
+  line-height: 28px;
+}
+
+.footer ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.footer ul div {
+  width: 20px;
+}
+
+.textwidget li {
+  border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+  margin-bottom: 10px;
+  padding-bottom: 10px;
+}
+.textwidget li img {
+  padding-right: 8px;
+  width: 100%;
+  float: left;
+}
+
+.footer-bottom {
+  padding-top: 50px;
+  padding-bottom: 40px;
+  background-color: #353330;
+}
+
+.footer-bottom .footer-image {
+  margin-bottom: 25px;
+  margin-top: 10px;
+  text-align: center;
+}
+
+.footer-image img {
+  max-width: 100%;
+}
+
+.footer-bottom .copyright {
+  text-align: center;
+  color: #969696;
+  font-size: 16px;
+}
+
+.footer-bottom .social-icons {
+  text-align: center;
+  margin-top: 15px;
+  padding-top: 8px;
+}
+
+.footer-bottom .social-icons a {
+  display: inline-block;
+  width: 40px;
+  height: 40px;
+  line-height: 40px;
+  font-size: 20px;
+  color: #8c8a86;
+  text-align: center;
+  margin-right: 8px;
+  background-color: #484540;
+  transition: color 0.3s, background-color 0.3s, border-color 0.3s;
+  overflow: hidden;
+  position: relative;
+  border-radius: 50%;
+}
+
+.social-icons a img {
+  max-width: 100%;
+}
+
+.social-icons .facebook:hover {
+  background-color: #3b5998;
+}
+
+.social-icons .google:hover {
+  background-color: #dd4b39;
+}
+
+.social-icons .linkedin:hover {
+  background-color: #007bb5;
+}
+
+.social-icons .twitter:hover {
+  background-color: #00aced;
+}
